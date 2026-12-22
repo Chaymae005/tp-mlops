@@ -4,3 +4,6 @@ mlflow.db
 __pycache__/
 models/
 data/prepare/
+*.swp.p
+reports/flaml.log
+data/transactions_fuite.csv
